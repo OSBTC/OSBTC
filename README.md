@@ -15,7 +15,7 @@
 
 ---
 
-OSBTC keeps Bitcoin's 2009 rules: 21 million coins, 50 per block, a halving every 210,000 blocks and 10-minute blocks. Only the mining algorithm is new. It is built for ordinary desktop and laptop CPUs, so the computer you already own can mine.
+Bitcoin's 2009 rules remain unchanged: 21 million coins, 50 OSBTC per block, a halving every 210,000 blocks, and 10-minute blocks. Only the mining algorithm is new, so the computer you already own is the miner.
 
 ## Mining: OSHash-Y
 
@@ -31,7 +31,7 @@ Testnet is under way. It has been running since October 2026, and we're using it
 
 **Mainnet launches Saturday, December 5, 2026, at 8:00 PM Eastern.**
 
-Nodes refuse any block stamped before that time, so nobody can mine early. Source code, wallets, the miner and connection details are published here and on [osbtc.site](https://osbtc.site) at launch, so everyone starts together.
+Nobody can mine a valid block before launch: nodes reject any block stamped before that time. Mainnet starts at a difficulty sized for a few hundred CPUs, so the first coins don't all go to whoever shows up first. Until block 2,016, difficulty adjusts every 24 blocks (about four hours) to match however many miners show up, then Bitcoin's normal rule takes over. Source code, wallets, the miner and connection details are published here and on [osbtc.site](https://osbtc.site) at launch, so everyone starts together.
 
 ## The numbers
 
@@ -42,13 +42,14 @@ Nodes refuse any block stamped before that time, so nobody can mine early. Sourc
 | Block reward | 50 OSBTC |
 | Halving | every 210,000 blocks |
 | Block time | 10 minutes |
+| Difficulty | adjusts every 24 blocks until block 2,016, then every 2,016 blocks |
 | Premine | none |
 
 Every coin comes from mining. There is no premine, no dev fund and no insider allocation.
 
 ## Solo first
 
-For the first weeks, OSBTC is meant to be mined solo, from your own computer and your own node. No account, no pool.
+For the first few weeks, OSBTC is meant to be mined directly from your own laptop or desktop, with the miner talking to your own node. No account, pool, or rental marketplace is required.
 
 We ask pool operators not to open public pools until after block 20,160. We can't stop anyone, but a solo start spreads the first coins across many people instead of a few large operators. Our own pool opens after block 20,160, and we'll announce it on the website.
 
