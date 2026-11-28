@@ -17,6 +17,16 @@
 
 OSBTC keeps Bitcoin's 2009 rules: 21 million coins, 50 per block, a halving every 210,000 blocks and 10-minute blocks. Only the mining algorithm is new. It is built for ordinary desktop and laptop CPUs, so the computer you already own can mine.
 
+## Mining: OSHash-Y
+
+OSBTC uses its own mining algorithm, **OSHash-Y**. It chains well-known, unmodified hash functions instead of inventing new cryptography, so there is little new to break. Each hash needs a block of memory that fits a desktop CPU, which is meant to favor the computers people already own over GPUs and specialized mining hardware.
+
+Block and transaction IDs stay the same as Bitcoin's. Only the mining step changes.
+
+## Testnet
+
+Testnet is under way. It has been running since October 2026, and we're using it to test the node, wallets and miner, including deliberate attacks on the network, before mainnet launches.
+
 ## Launch
 
 **Mainnet launches Saturday, December 5, 2026, at 8:00 PM Eastern.**
