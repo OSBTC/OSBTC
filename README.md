@@ -1,0 +1,60 @@
+<p align="center">
+  <img src="assets/osbtc.png" width="128" height="128" alt="OSBTC coin">
+</p>
+
+<h1 align="center">OSBTC · Old School Bitcoin</h1>
+
+<p align="center"><b>One CPU, one vote.</b></p>
+
+<p align="center">
+  <a href="https://osbtc.site">Website</a> ·
+  <a href="https://osbtc.site/terms/">Terms</a> ·
+  <a href="https://osbtc.site/privacy/">Privacy</a> ·
+  <a href="https://osbtc.site/risks/">Risk Notice</a>
+</p>
+
+---
+
+OSBTC keeps Bitcoin's 2009 rules: 21 million coins, 50 per block, a halving every 210,000 blocks and 10-minute blocks. Only the mining algorithm is new. It is built for ordinary desktop and laptop CPUs, so the computer you already own can mine.
+
+## Launch
+
+**Mainnet launches Saturday, December 5, 2026, at 8:00 PM Eastern.**
+
+Nodes refuse any block stamped before that time, so nobody can mine early. Source code, wallets, the miner and connection details are published here and on [osbtc.site](https://osbtc.site) at launch, so everyone starts together.
+
+## The numbers
+
+| | |
+|---|---|
+| Ticker | OSBTC |
+| Max supply | 21,000,000 |
+| Block reward | 50 OSBTC |
+| Halving | every 210,000 blocks |
+| Block time | 10 minutes |
+| Premine | none |
+
+Every coin comes from mining. There is no premine, no dev fund and no insider allocation.
+
+## Solo first
+
+For the first weeks, OSBTC is meant to be mined solo, from your own computer and your own node. No account, no pool.
+
+We ask pool operators not to open public pools until after block 20,160. We can't stop anyone, but a solo start spreads the first coins across many people instead of a few large operators. Our own pool opens after block 20,160, and we'll announce it on the website.
+
+## Wallets
+
+At launch: wallets for Windows, Linux, macOS and Android, and a CPU miner. You hold your own keys. We never see your recovery phrase and cannot recover it or reverse a payment.
+
+## Before you take part
+
+OSBTC is new software and has not had an independent security review. Coins may have no value. While the network is young, wait for 60 confirmations (about 10 hours) before you treat a payment as final. Read the [Risk Notice](https://osbtc.site/risks/) first.
+
+## Contact
+
+- Support: [support@osbtc.site](mailto:support@osbtc.site)
+- Security issues: [security@osbtc.site](mailto:security@osbtc.site). Please report privately, not in a public issue.
+
+---
+
+<sub>© 2026 OSBTC, a division of myGIGlife INC.</sub>
