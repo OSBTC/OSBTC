@@ -25,7 +25,7 @@ Block and transaction IDs stay the same as Bitcoin's. Only the mining step chang
 
 ## Testnet
 
-Testnet is under way. It has been running since October 2026, and we're using it to test the node, wallets and miner, including deliberate attacks on the network, before mainnet launches.
+Testnet is under way. It has been running since October 2026, and we're using it to test the node, wallets and miner, including deliberate attacks on the network, before mainnet launches. Testnet is private until launch, when the code is released.
 
 ## Launch
 
