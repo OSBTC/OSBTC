@@ -59,7 +59,7 @@ At launch: wallets for Windows, Linux, macOS and Android, and a CPU miner. You h
 
 ## Before you take part
 
-OSBTC is new software and has not had an independent security review. Coins may have no value. While the network is young, wait for 60 confirmations (about 10 hours) before you treat a payment as final. Read the [Risk Notice](https://osbtc.site/risks/) first.
+OSBTC is new software and has not had an independent security review. Coins may have no value. Newly mined coins can be spent after 100 confirmations, and coins you receive after 1. While the network is young, we recommend waiting for 60 confirmations (about 10 hours) before you treat a payment as final. Read the [Risk Notice](https://osbtc.site/risks/) first.
 
 ## Contact
 
