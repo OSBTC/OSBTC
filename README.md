@@ -17,15 +17,15 @@
 
 Bitcoin's 2009 rules remain unchanged: 21 million coins, 50 OSBTC per block, a halving every 210,000 blocks, and 10-minute blocks. Only the mining algorithm is new, so the computer you already own is the miner.
 
-## Mining: OSHash-Y
+## Mining: OSHash-XY
 
-OSBTC uses its own mining algorithm, **OSHash-Y**. It chains well-known, unmodified hash functions instead of inventing new cryptography, so there is little new to break. Each hash needs a block of memory that fits a desktop CPU, which is meant to favor the computers people already own over GPUs and specialized mining hardware.
+OSBTC uses its own mining algorithm, **OSHash-XY**. It is built from well-known, long-reviewed building blocks instead of new cryptography, so there is little new to break. It is designed for the processor in an ordinary desktop or laptop, so the computers people already own stay competitive with GPUs and specialized mining hardware. Existing Monero mining rigs, pools and rented hashrate can't simply be pointed at it. The full details are published with the code at launch.
 
 Block and transaction IDs stay the same as Bitcoin's. Only the mining step changes.
 
 ## Testnet
 
-Testnet is under way. It has been running since October 2026, and we're using it to test the node, wallets and miner, including deliberate attacks on the network, before mainnet launches. Testnet is private until launch, when the code is released.
+Testnet is running and being tested now. We restarted it on November 29, 2026 with the new OSHash-XY algorithm, and we're using it to test the node, wallets and miner, including deliberate attacks on the network, before mainnet launches. Testnet is private until launch, when the code is released.
 
 ## Launch
 
