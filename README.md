@@ -29,7 +29,7 @@ Testnet is under way. It has been running since October 2026, and we're using it
 
 ## Launch
 
-**Mainnet launches Saturday, December 5, 2026, at 8:00 PM Eastern.**
+**Mainnet launches Saturday, January 2, 2027, at 8:00 PM Eastern.**
 
 Nobody can mine a valid block before launch: nodes reject any block stamped before that time. Mainnet starts at a difficulty sized for a few hundred CPUs, so the first coins don't all go to whoever shows up first. Until block 2,016, difficulty adjusts every 24 blocks (about four hours) to match however many miners show up, then Bitcoin's normal rule takes over. Source code, wallets, the miner and connection details are published here and on [osbtc.site](https://osbtc.site) at launch, so everyone starts together.
 
